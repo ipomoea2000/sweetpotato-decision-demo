@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Bayou Belle",
+    "notes": "Prototype rule set treats Bayou Belle as relatively more tolerant of low P conditions based on station research concepts.",
+    "scores": {
+      "N": { "low": 1, "medium": 2, "high": 1 },
+      "P": { "low": 3, "medium": 3, "high": 2 },
+      "K": { "low": 1, "medium": 2, "high": 3 }
+    },
+    "flags": {
+      "lowP": "Often used here as the reference for lower-P fit in this prototype.",
+      "highN": "Watch vine growth and storage root set when N is high. Validate with field scouting."
+    }
+  },
+  {
+    "name": "Beauregard",
+    "notes": "Prototype rule set treats Beauregard as a familiar reference cultivar with moderate balanced fertility fit.",
+    "scores": {
+      "N": { "low": 1, "medium": 3, "high": 2 },
+      "P": { "low": 1, "medium": 3, "high": 2 },
+      "K": { "low": 1, "medium": 3, "high": 3 }
+    },
+    "flags": {
+      "lowP": "Low-P fields should be validated with soil test, root set observations, and local history.",
+      "highN": "High N can increase vine growth risk in some situations."
+    }
+  },
+  {
+    "name": "Evangeline",
+    "notes": "Prototype rule set treats Evangeline as more likely to benefit from adequate/balanced fertility, especially where P is not limiting.",
+    "scores": {
+      "N": { "low": 1, "medium": 3, "high": 2 },
+      "P": { "low": 0, "medium": 3, "high": 3 },
+      "K": { "low": 1, "medium": 2, "high": 3 }
+    },
+    "flags": {
+      "lowP": "Low-P conditions may reduce confidence for this fit in the prototype.",
+      "highN": "Use soil test and vine/root balance observations to avoid excess vegetative growth."
+    }
+  }
+]
